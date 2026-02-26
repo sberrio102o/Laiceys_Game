@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/bg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/titlebg" />
+
+    <ImageView
+        android:id="@+id/laceys_entrace"
+        android:layout_width="357dp"
+        android:layout_height="283dp"
+        app:layout_constraintBottom_toBottomOf="@+id/bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/txt_instruccions"
+        app:layout_constraintVertical_bias="1.0"
+        app:srcCompat="@drawable/lacey_page22" />
+
+    <TextView
+        android:id="@+id/txt_history"
+        style="@android:style/Widget.TextView.SpinnerItem"
+        android:layout_width="362dp"
+        android:layout_height="163dp"
+        android:layout_marginBottom="552dp"
+        android:fontFamily="sans-serif-black"
+        android:text="Lacey tiene una de las tiendas de mascotas más famosas de la ciudad! La gente viene de todas partes para comprar a su pequeño compañero peludo perfecto, y será tu trabajo ayudarla hoy. "
+        android:textColor="#AC88C5"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.326"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/imageView"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/txt_instruccions"
+        android:layout_width="340dp"
+        android:layout_height="163dp"
+        android:layout_marginTop="284dp"
+        android:fontFamily="sans-serif-black"
+        android:text="Instrucciones: Escucha las necesidades de los animales del cliente y usa los artículos de la fila inferior para personalizarlos y prepararlos para su nuevo hogar. Recuerda: los animales de la tienda de mascotas de Lacey deben ser siempre perfectos para sus nuevos dueños. ¡Mucha suerte!"
+        android:textColor="#AC88C5"
+        android:textColorHighlight="#FFFFFF"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.492"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/btn_playe"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        app:layout_constraintBottom_toBottomOf="@+id/bg"
+        app:layout_constraintEnd_toEndOf="@+id/bg"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/bg"
+        app:layout_constraintVertical_bias="0.767"
+        app:srcCompat="@drawable/playbtnoutbg" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
